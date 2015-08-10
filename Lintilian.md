@@ -4,7 +4,7 @@
 
 Matter transportation works. Well...
 
-Matter construction works. The Lintilian company created the first matter constructor capable of something as complicated as a well crafted corned-beef sandwich, and in doing to accidentally created something capable of crafting something capable of crafting something as complicated as people.
+Matter construction works. The Lintilian company created the first matter constructor capable of something as complicated as a well crafted corned-beef sandwich, and in doing so accidentally created something capable of crafting something capable of crafting something as complicated as people.
 
 And if you deconstruct a corned-beef sandwich, and send over the exact sequence of matter, is it still the same sandwich? (Yes, said the courts)
 
