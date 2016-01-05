@@ -17,6 +17,7 @@ They're not races, not really. But they're not classes either. Consider it a Lin
 * The [[Lintilian]] - Define 'mortality', exactly.
 * The [[Improved]] - It's not that we're better, we're just... above.
 * The [[Second Reconnaissance]] - Social construction architects.
+* [[Jone's Frontier]]
 * The others.
 
 ## Observations
