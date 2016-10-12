@@ -27,7 +27,7 @@ They're not races, not really. But they're not classes either. Consider it a Lin
 * The Seed
 * The Destiny
 
-## The Syndicates
+## The [[Syndicates]]
 
 These are where the factions are.
 
