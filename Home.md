@@ -4,7 +4,7 @@ These are launchpads. They're rough sketches of a universe, and may contain deta
 
 * [[The Caravans are a Milk Run]]
 * Shipshape & Bristol Fashion
-* The Ballet of the Ships is incredible
+* [[The Ballet of the Ships is incredible]]
 * The bell of the fifth hour after rise
 * If you understand anything, understand the sequence
 * Prepare for Bluedark/Blackout, Action stations
