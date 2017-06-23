@@ -25,7 +25,7 @@ They're not races, not really. But they're not classes either. Consider it a Lin
 * The [[Lintilian]] - Define 'mortality', exactly.
 * The [[Improved]] - It's not that we're better, we're just... above.
 * The Equality
-* The Seed
+* The Seed - [[Better Testers]]
 * The Destiny
 
 ## The [[Syndicates]]
